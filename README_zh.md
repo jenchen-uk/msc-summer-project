@@ -3,7 +3,7 @@
 [English ver.](README.md)
 
 此專案以 HCI (人機互動) 為研究方向，著重於實踐需求與AI應用的結合  
-以 Steamlit 撰寫介面原型並串接 LLM 模型，將非結構化的獸醫病歷與決策轉成兩種不同的解釋說明  
+以 Streamlit 撰寫介面原型並串接 LLM 模型，將非結構化的獸醫病歷與決策轉成兩種不同的解釋說明  
 主要研究何種解釋最能幫助飼主理解獸醫決定，以期改善未來寵物醫病溝通模式
 
 技術棧：Python、Streamlit、OpenAI API 串接、JSON Schema
